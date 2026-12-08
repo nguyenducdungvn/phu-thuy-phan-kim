@@ -31,9 +31,9 @@ window.APP_CONFIG = {
      Để trống tất cả thì mục chuyển khoản tự ẩn. */
   donate: {
     qrImage: 'assets/donate/qr.jpg',
-    bankBin: '970418',            // mã BIN ngân hàng, vd: '970436' (Vietcombank) — xem danh sách trong core/vietqr.js
-    bankName: 'BIDV',           // vd: 'Vietcombank'
-    accountNo: '3210256468',          // số tài khoản
+    bankBin: '970443',            // mã BIN ngân hàng, vd: '970436' (Vietcombank) — xem danh sách trong core/vietqr.js
+    bankName: 'SHB',            // vd: 'Vietcombank'
+    accountNo: '0983041223',          // số tài khoản
     accountName: 'NGUYEN DUC DUNG',        // tên chủ tài khoản (IN HOA, không dấu)
     amount: 0,              // số tiền gợi ý (0 = người chuyển tự nhập)
     note: 'Cafe Phu thuy Phan kim'   // nội dung chuyển khoản (không dấu, ≤ 25 ký tự)
