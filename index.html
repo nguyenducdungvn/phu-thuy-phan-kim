@@ -1,43 +1,22 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Phù thủy Phân kim — Học viện Giả kim</title>
-<meta name="description" content="Trò chơi giáo dục: vừa học hoá học vừa nhập vai phù thủy. Có lý thuyết, mô phỏng 3D, an toàn và miễn trừ.">
-<meta name="theme-color" content="#1a1326">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Phù thủy">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
-<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-<link rel="stylesheet" href="core/style.css">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phù thủy Phân kim đã chuyển sang ndtvn.com</title>
+<link rel="canonical" href="https://ndtvn.com/tro-choi/phu-thuy-phan-kim/">
+<script>
+/* Gửi kèm tiến trình chơi sang địa chỉ mới. Phần sau dấu # không gửi lên máy chủ. */
+(function () {
+  var moi = 'https://ndtvn.com/tro-choi/phu-thuy-phan-kim/' + location.search, luu = null;
+  try { luu = localStorage.getItem('hocvien-phan-kim-v2') || localStorage.getItem('phuthuy-phankim-v1'); } catch (e) { /* trình duyệt chặn lưu */ }
+  location.replace(moi + (luu ? '#luu=' + encodeURIComponent(luu) : ''));
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://ndtvn.com/tro-choi/phu-thuy-phan-kim/"></noscript>
+<style>body{font-family:system-ui,sans-serif;line-height:1.6;max-width:36rem;margin:15vh auto;padding:0 1rem}</style>
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="#home"><img class="logo" id="brandLogo" src="assets/icons/logo.svg" alt=""><span><b id="brandTitle">Phù thủy</b><small id="brandSub"></small></span></a>
-  <div class="rankbox" id="rankbox"></div>
-  <button class="menubtn" id="menubtn" aria-label="Mở menu">☰</button>
-  <nav class="nav" id="nav"></nav>
-</header>
-
-<main id="main"></main>
-
-<footer class="foot"><div class="wrap" id="foot"></div></footer>
-
-<div class="modal" id="modal" hidden><div class="modal-box" id="modalBox"></div></div>
-<div class="lightbox" id="lightbox" hidden><img id="lbImg" alt=""><p id="lbCap"></p><button class="lbclose" aria-label="Đóng">✕</button></div>
-<div class="toast" id="toast"></div>
-
-<script src="vendor/three.min.js"></script>
-<script src="vendor/qrcode.js"></script>
-<script src="core/vietqr.js"></script>
-<script src="core/lab3d.js"></script>
-<script src="app.config.js"></script>
-<script src="core/engine.js"></script>
-<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+<p>Phù thủy Phân kim đã chuyển sang ndtvn.com. <a href="https://ndtvn.com/tro-choi/phu-thuy-phan-kim/">Mở trò chơi ở địa chỉ mới</a>.</p>
 </body>
 </html>
